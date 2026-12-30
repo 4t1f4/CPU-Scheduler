@@ -137,7 +137,7 @@
 						class="hidden items-center gap-2 rounded-full border border-amber-400/10 bg-amber-400/[0.05] px-3 py-2 sm:flex"
 					>
 						<span class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
-						<span class="text-[11px] text-amber-300"> API not connected </span>
+						<span class="text-[11px] text-amber-300"> API Connected </span>
 					</div>
 
 					<div
